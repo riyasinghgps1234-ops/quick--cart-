@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>QuickCart Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAVBAR (Task 6) -->
+<nav class="navbar navbar-dark bg-dark px-3">
+  <h4 class="text-white">QuickCart</h4>
+  <div class="text-white">
+    🛒 Cart: <span id="cartCount">0</span>
+  </div>
+</nav>
+
+<div class="container mt-3">
+
+  <!--  CONTROLS (Task 2,3,5) -->
+  <div class="row g-2">
+    <div class="col-md-4">
+      <input id="search" class="form-control" placeholder="Search products..." />
+    </div>
+
+    <div class="col-md-4">
+      <select id="category" class="form-select"></select>
+    </div>
+
+    <div class="col-md-4">
+      <select id="sort" class="form-select">
+        <option value="">Sort by price</option>
+        <option value="low">Low → High</option>
+        <option value="high">High → Low</option>
+      </select>
+    </div>
+  </div>
+  <h5 id="count"></h5>
+
+  <!--  PRODUCT LIST (Task 1) -->
+  <div id="productList" class="row mt-4"></div>
+
+</div>
+
+<!-- MODAL (Task 4) -->
+<div class="modal fade" id="productModal">
+  <div class="modal-dialog">
+    <div class="modal-content p-3">
+      <h5 id="modalTitle"></h5>
+      <p id="modalDesc"></p>
+      <p id="modalPrice"></p>
+      <p id="modalRating"></p>
+    </div>
+  </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="app.js"></script>
+</body>
+</html>
